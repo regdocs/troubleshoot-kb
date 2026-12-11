@@ -1,0 +1,23 @@
+# Troubleshoot knowledge base
+
+> Support knowledge by Frappe product, from support tickets.
+
+## Products
+- [ERPNext](erpnext/README.md): ERPNext is an open-source ERP app built on the Frappe Framework. It covers accounts, stock, sales, purchase, manufacturing, HR, and more. Most users run it on Frappe Cloud. Some run it on their own se
+- [Frappe Cloud](frappe-cloud/README.md): Frappe Cloud is the hosting service run by Frappe. Customers host Frappe and ERPNext sites on it. A customer groups apps into a bench, deploys the bench, creates sites on it, and then updates, backs u
+- [Frappe Framework](frappe-framework/README.md): Frappe Framework is the base app that every Frappe product runs on. It gives the desk UI, DocTypes, permissions, print formats, background jobs, the REST API, login and two-factor auth, and the `bench
+- [HRMS](hrms/README.md): HRMS is Frappe HR, the open-source HR app built on the Frappe Framework and ERPNext. It covers employees, attendance, shifts, leave, expense claims, employee advances, loans, appraisals, recruitment, 
+- [Frappe School](frappe-school/README.md): Frappe School is the learning portal for Frappe products. It runs courses, live and recorded batches, assignments, quizzes, evaluations and certificates. It also takes payments for paid batches and ce
+- [Frappe Helpdesk](frappe-helpdesk/README.md): Frappe Helpdesk is a ticket app built on the Frappe Framework. It takes tickets from email, lets agents reply from the desk, and tracks SLA timers. It also has assignment rules, a customer portal and 
+- [Frappe CRM](frappe-crm/README.md): Frappe CRM is the sales app for leads, deals, tasks, calls, and emails. It runs on Frappe Framework and often works with ERPNext. When a deal is won, it can create a customer, quotation, or sales orde
+- [Frappe Lending](frappe-lending/README.md): Frappe Lending is an app for ERPNext. It runs loans end to end. It handles loan products, disbursements, repayment schedules, demands, collections, penalties, restructures, write-offs and the postings
+- [Marketplace](marketplace/README.md): The Frappe Cloud Marketplace is the app store for Frappe apps. A site owner installs an app from it onto a site. The app must be on a version the site can use. A publisher lists an app here, adds a ve
+- [Frappe Learning](frappe-learning/README.md): Frappe Learning (also called LMS) is the learning app for courses, lessons, quizzes, certificates, batches, and student enrolments. It runs on Frappe Framework. Many tickets come from app updates that
+- [Frappe Insights](frappe-insights/README.md): Frappe Insights is the dashboard and query app. Users build queries, workbooks, charts, and dashboards on top of a site database or another data source such as PostgreSQL. Most tickets are about slow 
+- [PRM (Partner Relationship Management)](prm/README.md): PRM is the partner side of Frappe Cloud. Frappe partners use it to see partner leads, manage their partner profile on the Frappe website, link certificates, and approve customers linked to their partn
+- [Sentry alert tickets](sentry/README.md): Sentry is the error tracking tool behind these tickets. When the same error happens 10 or more times and affects several users, the support system opens a ticket. Its title starts with "[Sentry]" and 
+- [Frappe Drive](frappe-drive/README.md): Frappe Drive is the file storage app. It stores folders, files, teams, and shares. It runs on Frappe Framework and can keep files on local disk or on S3 storage. Tickets are mostly about folder errors
+- [Education](education/README.md): Education is the Frappe app for schools and colleges. It adds students, programs, courses, fees and instructors on top of ERPNext. Only a few support tickets reach us for it, and most of them are abou
+- [Raven](raven/README.md): Raven is the chat app for Frappe. Users chat with each other inside a Frappe site. It is installed on a bench or on Frappe Cloud like any other app. Most problems in the tickets are about install, upd
+- [Gameplan](gameplan/README.md): Gameplan is a project and task app for Frappe. Teams use it for discussions, pages, and tasks. It is installed on a bench first, then on a site. Newer releases put Tasks and Pages behind a switch in S
+- [Managed Press](managed-press/README.md): Managed Press was a Frappe Cloud offer. Frappe Cloud deployed and managed sites on a customer's own clusters. The offer is discontinued, so most new questions are about closing it out or moving sites.

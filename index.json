@@ -1,0 +1,1236 @@
+{
+  "products": [
+    {
+      "slug": "erpnext",
+      "name": "ERPNext",
+      "path": "erpnext/README.md",
+      "summary": "ERPNext is an open-source ERP app built on the Frappe Framework. It covers accounts, stock, sales, purchase, manufacturing, HR, and more. Most users run it on Frappe Cloud. Some run it on their own servers. The app has many modules, and each one has its own rules for posting, cancelling, and reporting.",
+      "stats": {
+        "ticket_count": 10517,
+        "period_start": "2026-01-01",
+        "period_end": "2026-12-11",
+        "ticket_types": {
+          "Bug": 2818,
+          "To Validate": 2515,
+          "Invalid": 1012,
+          "Functional Query": 818,
+          "(none)": 566,
+          "Feature Request": 418,
+          "How to": 345,
+          "Customization": 301,
+          "Performance": 154,
+          "Data Issue": 142,
+          "Non Replicable": 140,
+          "Site Down": 128,
+          "Site Related": 116,
+          "Duplicate": 114,
+          "Deploy issues": 100,
+          "Billing": 99,
+          "Service Request": 82,
+          "Version Upgrade": 81,
+          "Unsupported Plan": 74,
+          "UI/UX": 71,
+          "Sales Query": 67,
+          "FC Invoice/Billing": 49,
+          "FS Courses": 41,
+          "Server Down": 31,
+          "Error Report": 31,
+          "User Issue": 27,
+          "Unsupported Application": 26,
+          "Internal": 26,
+          "FS Evaluations": 24,
+          "Subscription/Renewal": 17,
+          "Marketplace App": 16,
+          "Github Issue": 12,
+          "Integration Support": 10,
+          "Partner Customizations": 9,
+          "FC Storage": 7,
+          "Sentry Alert": 7,
+          "Support Portal": 6,
+          "System Down": 5,
+          "Investigation": 4,
+          "Downgrade request": 3,
+          "ERPNext Subscription/Renewal": 2,
+          "FC Marketplace": 1,
+          "Open Source User": 1,
+          "Scenario Mapping": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "Sales orders, invoices and pricing (about 1,000 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "General ledger, trial balance and period closing (about 890 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Stock entries, transfers, batches and serial numbers (about 800 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "GST, e-invoice and e-way bill (about 800 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Payments and bank reconciliation (about 720 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Permissions and login (about 660 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Purchase orders, receipts and invoices (about 560 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Reports showing wrong or missing data (about 530 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Upgrades and failed patches (about 410 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Email not sent or not received (about 350 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Manufacturing: work orders, BOM and job cards (about 300 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Print formats (about 260 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Data import, export and timeouts (about 320 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Other recurring issues",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "frappe-cloud",
+      "name": "Frappe Cloud",
+      "path": "frappe-cloud/README.md",
+      "summary": "Frappe Cloud is the hosting service run by Frappe. Customers host Frappe and ERPNext sites on it. A customer groups apps into a bench, deploys the bench, creates sites on it, and then updates, backs up, restores or moves those sites. Most support tickets are about failed deploys, failed updates, sites that are down, and failed restores.",
+      "stats": {
+        "ticket_count": 10109,
+        "period_start": "2026-01-01",
+        "period_end": "2026-12-11",
+        "ticket_types": {
+          "To Validate": 2661,
+          "Deploy issues": 1709,
+          "Bug": 1185,
+          "Site Down": 793,
+          "(none)": 521,
+          "Site Related": 497,
+          "Performance": 341,
+          "Billing": 309,
+          "Version Upgrade": 267,
+          "FC Invoice/Billing": 252,
+          "Service Request": 194,
+          "Server Down": 183,
+          "Functional Query": 176,
+          "Customization": 140,
+          "Feature Request": 115,
+          "Duplicate": 109,
+          "How to": 96,
+          "FC Storage": 87,
+          "Data Issue": 76,
+          "UI/UX": 61,
+          "Subscription/Renewal": 57,
+          "Internal": 40,
+          "Invalid": 37,
+          "Non Replicable": 28,
+          "Marketplace App": 25,
+          "Error Report": 24,
+          "Sales Query": 22,
+          "Sentry Alert": 16,
+          "Backup S3/ Dropbox": 13,
+          "User Issue": 13,
+          "Partner Customizations": 9,
+          "Unsupported Plan": 8,
+          "Downgrade request": 8,
+          "Unsupported Application": 7,
+          "Data Privacy & DPA": 7,
+          "System Down": 6,
+          "Performance Optimization": 4,
+          "Add-On storage": 3,
+          "Print": 3,
+          "ERPNext Subscription/Renewal": 2,
+          "Integration Support": 2,
+          "FC Marketplace": 1,
+          "Open Source User": 1,
+          "Investigation": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "Site update or migration fails or hangs",
+          "ticket_refs": []
+        },
+        {
+          "title": "Site down or unreachable",
+          "ticket_refs": []
+        },
+        {
+          "title": "Restore or backup fails",
+          "ticket_refs": []
+        },
+        {
+          "title": "Deploy fails or stays in Deploying",
+          "ticket_refs": []
+        },
+        {
+          "title": "Email not sent",
+          "ticket_refs": []
+        },
+        {
+          "title": "Login, 2FA or SSH access",
+          "ticket_refs": []
+        },
+        {
+          "title": "Version upgrade blocked or fails",
+          "ticket_refs": []
+        },
+        {
+          "title": "Custom app or app install fails",
+          "ticket_refs": []
+        },
+        {
+          "title": "Slow site, lock wait or deadlock",
+          "ticket_refs": []
+        },
+        {
+          "title": "Database or server disk full",
+          "ticket_refs": []
+        },
+        {
+          "title": "Domain or SSL",
+          "ticket_refs": []
+        },
+        {
+          "title": "Scheduler or background workers stopped",
+          "ticket_refs": []
+        },
+        {
+          "title": "Daily compute limit reached",
+          "ticket_refs": []
+        },
+        {
+          "title": "Site creation stuck or broken",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "frappe-framework",
+      "name": "Frappe Framework",
+      "path": "frappe-framework/README.md",
+      "summary": "Frappe Framework is the base app that every Frappe product runs on. It gives the desk UI, DocTypes, permissions, print formats, background jobs, the REST API, login and two-factor auth, and the `bench` command line tool. Apps such as ERPNext and HRMS run on top of it, so many tickets mention an app but the cause sits in the framework. This guide covers the framework-level causes and fixes.",
+      "stats": {
+        "ticket_count": 1149,
+        "period_start": "2026-01-01",
+        "period_end": "2026-12-10",
+        "ticket_types": {
+          "Bug": 460,
+          "To Validate": 243,
+          "Functional Query": 76,
+          "Customization": 72,
+          "Feature Request": 43,
+          "Deploy issues": 33,
+          "How to": 26,
+          "Performance": 23,
+          "Version Upgrade": 19,
+          "Site Down": 19,
+          "UI/UX": 19,
+          "Non Replicable": 17,
+          "Duplicate": 14,
+          "Invalid": 13,
+          "Site Related": 12,
+          "(none)": 12,
+          "Data Issue": 11,
+          "Service Request": 11,
+          "Unsupported Plan": 5,
+          "Server Down": 5,
+          "Internal": 3,
+          "Unsupported Application": 3,
+          "Performance Optimization": 2,
+          "User Issue": 2,
+          "Billing": 1,
+          "Github Issue": 1,
+          "Sales Query": 1,
+          "FC Storage": 1,
+          "Print": 1,
+          "System Down": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "1. Workspaces and desktop icons are missing or wrong (about 120 to 150 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "2. Upgrades and migrations fail (about 125 to 150 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "3. \"Not permitted\" or 403 errors, and roles that change (about 95 to 125 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "4. Print formats and PDF generation fail (about 90 to 110 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "5. Timeouts, 502 and 504 errors, and slow pages (about 90 to 160 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "6. Background jobs, the scheduler and RQ workers (about 35 to 70 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "7. Emails not sent or not received (about 80 to 95 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "8. Login errors, 500 after login, and two-factor (OTP) (about 65 to 100 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "9. Report view, list view and query report errors (about 80 to 125 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "10. Custom fields, Customize Form and naming series (about 50 to 130 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "11. Data import and export (about 35 to 50 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "12. API, server scripts and tokens (about 30 to 65 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "13. Bench commands, app install and deploy failures (about 25 to 90 tickets)",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "hrms",
+      "name": "HRMS",
+      "path": "hrms/README.md",
+      "summary": "HRMS is Frappe HR, the open-source HR app built on the Frappe Framework and ERPNext. It covers employees, attendance, shifts, leave, expense claims, employee advances, loans, appraisals, recruitment, and the HR mobile app. India Payroll is a separate app that adds Indian payroll rules such as PF, ESI, professional tax and TDS. Payroll answers here depend on settings in both apps.",
+      "stats": {
+        "ticket_count": 718,
+        "period_start": "2026-01-01",
+        "period_end": "2026-12-06",
+        "ticket_types": {
+          "To Validate": 272,
+          "Bug": 238,
+          "Functional Query": 51,
+          "Feature Request": 32,
+          "Customization": 22,
+          "How to": 17,
+          "Data Issue": 14,
+          "(none)": 14,
+          "Deploy issues": 11,
+          "Non Replicable": 9,
+          "Invalid": 6,
+          "UI/UX": 6,
+          "Duplicate": 4,
+          "Sales Query": 3,
+          "Performance": 3,
+          "Service Request": 3,
+          "Unsupported Plan": 2,
+          "Internal": 2,
+          "User Issue": 2,
+          "Error Report": 2,
+          "Site Related": 1,
+          "Partner Customizations": 1,
+          "Sentry Alert": 1,
+          "Site Down": 1,
+          "Version Upgrade": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "1. Attendance is missing, marked absent, or wrong (about 111 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "2. Migration, update and deploy failures (about 97 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "3. Payroll Entry and salary slip errors (about 96 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "4. Leave applications, holidays and half-days (about 78 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "5. Expense claims and employee advances (about 72 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "6. Leave allocation, balance and carry forward (about 51 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "7. India Payroll tax and statutory deductions (about 48 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "8. Permissions, roles and reporting lines (about 46 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "9. Recruitment and job applicants (about 20 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "10. Mobile app check-in, login and install (about 15 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "11. Reports and dashboards (about 9 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "12. Appraisals, performance and employee records (about 11 tickets)",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "frappe-school",
+      "name": "Frappe School",
+      "path": "frappe-school/README.md",
+      "summary": "Frappe School is the learning portal for Frappe products. It runs courses, live and recorded batches, assignments, quizzes, evaluations and certificates. It also takes payments for paid batches and certifications. Most support requests are about booking an evaluation, a certificate, an assignment that will not submit, or a payment that did not give access.",
+      "stats": {
+        "ticket_count": 495,
+        "period_start": "2026-01-01",
+        "period_end": "2026-12-10",
+        "ticket_types": {
+          "To Validate": 279,
+          "How to": 51,
+          "(none)": 43,
+          "Invalid": 36,
+          "Billing": 20,
+          "FS Courses": 14,
+          "Site Related": 14,
+          "Bug": 10,
+          "FS Evaluations": 5,
+          "FC Invoice/Billing": 5,
+          "Duplicate": 4,
+          "Sales Query": 4,
+          "Functional Query": 3,
+          "UI/UX": 2,
+          "Service Request": 2,
+          "Partner Customizations": 1,
+          "Customization": 1,
+          "Feature Request": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "1. Evaluation booking, deadlines and reschedules (about 132 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "2. Certificate name, email, version, link and download (about 90 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "3. Assignment stuck or rejected (about 54 primary matches, 88 in total)",
+          "ticket_refs": []
+        },
+        {
+          "title": "4. Payment done but no enrollment or no access (about 31 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "5. Invoice, GST and tax invoice requests (about 36 tickets, plus billing ones)",
+          "ticket_refs": []
+        },
+        {
+          "title": "6. Class links, recorded videos and quiz issues (about 17 primary matches)",
+          "ticket_refs": []
+        },
+        {
+          "title": "7. Login, email and account access (about 6 primary matches, about 44 in total)",
+          "ticket_refs": []
+        },
+        {
+          "title": "8. Course, pricing and eligibility questions (about 11 primary matches)",
+          "ticket_refs": []
+        },
+        {
+          "title": "9. Noise to ignore: bounces, out-of-office, spam and test emails (about 28 primary matches, plus about 41 unsorted)",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "frappe-helpdesk",
+      "name": "Frappe Helpdesk",
+      "path": "frappe-helpdesk/README.md",
+      "summary": "Frappe Helpdesk is a ticket app built on the Frappe Framework. It takes tickets from email, lets agents reply from the desk, and tracks SLA timers. It also has assignment rules, a customer portal and a Manager role. Customers raise tickets in the portal or by email, and agents work them in the Helpdesk desk.",
+      "stats": {
+        "ticket_count": 359,
+        "period_start": "2026-01-03",
+        "period_end": "2026-12-10",
+        "ticket_types": {
+          "To Validate": 113,
+          "Bug": 83,
+          "Feature Request": 28,
+          "Customization": 20,
+          "(none)": 18,
+          "Functional Query": 16,
+          "Invalid": 14,
+          "Deploy issues": 13,
+          "How to": 12,
+          "Internal": 6,
+          "UI/UX": 5,
+          "Non Replicable": 4,
+          "Data Issue": 4,
+          "Performance": 4,
+          "Site Down": 4,
+          "Site Related": 4,
+          "Version Upgrade": 3,
+          "Subscription/Renewal": 2,
+          "FC Invoice/Billing": 1,
+          "Server Down": 1,
+          "Service Request": 1,
+          "Billing": 1,
+          "User Issue": 1,
+          "Sentry Alert": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "Outbound email and notifications not delivered",
+          "ticket_refs": []
+        },
+        {
+          "title": "Visibility: agents, managers and team members cannot see tickets",
+          "ticket_refs": []
+        },
+        {
+          "title": "Deploy, install, upgrade and build failures",
+          "ticket_refs": []
+        },
+        {
+          "title": "Inbound email not pulled or not creating tickets",
+          "ticket_refs": []
+        },
+        {
+          "title": "Permission errors and login problems",
+          "ticket_refs": []
+        },
+        {
+          "title": "Page errors, lag and stale views",
+          "ticket_refs": []
+        },
+        {
+          "title": "Assignment rules and round robin",
+          "ticket_refs": []
+        },
+        {
+          "title": "Attachments and inline images",
+          "ticket_refs": []
+        },
+        {
+          "title": "SLA timers and time metrics",
+          "ticket_refs": []
+        },
+        {
+          "title": "Dashboard and reports",
+          "ticket_refs": []
+        },
+        {
+          "title": "Customization requests",
+          "ticket_refs": []
+        },
+        {
+          "title": "Billing and plan changes",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "frappe-crm",
+      "name": "Frappe CRM",
+      "path": "frappe-crm/README.md",
+      "summary": "Frappe CRM is the sales app for leads, deals, tasks, calls, and emails. It runs on Frappe Framework and often works with ERPNext. When a deal is won, it can create a customer, quotation, or sales order in ERPNext. Most support tickets come from installs and updates, user access, and the sync with ERPNext.",
+      "stats": {
+        "ticket_count": 287,
+        "period_start": "2026-01-06",
+        "period_end": "2026-12-10",
+        "ticket_types": {
+          "To Validate": 131,
+          "Bug": 77,
+          "Functional Query": 14,
+          "Customization": 14,
+          "Feature Request": 8,
+          "(none)": 7,
+          "Deploy issues": 6,
+          "How to": 4,
+          "Data Issue": 4,
+          "UI/UX": 4,
+          "Internal": 3,
+          "Site Related": 2,
+          "Invalid": 2,
+          "Non Replicable": 2,
+          "Unsupported Application": 2,
+          "Sales Query": 2,
+          "Service Request": 2,
+          "Version Upgrade": 1,
+          "Subscription/Renewal": 1,
+          "Performance": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "1. Install, deploy, or upgrade fails (about 25 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "2. Users, roles, and lead visibility (about 20 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "3. Lead to deal, and deal to customer, quotation, or sales order (about 20 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "4. Email, WhatsApp, and Facebook or Meta lead sync (about 16 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "5. Lists, filters, kanban, and dashboards (about 16 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "6. Mobile and tablet layout (about 10 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "7. Import of leads and contacts (about 8 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "8. Calls (Twilio or Exotel) (about 6 tickets)",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "frappe-lending",
+      "name": "Frappe Lending",
+      "path": "frappe-lending/README.md",
+      "summary": "Frappe Lending is an app for ERPNext. It runs loans end to end. It handles loan products, disbursements, repayment schedules, demands, collections, penalties, restructures, write-offs and the postings that go to the ledger. Many customers use it through their own loan system, which calls the Lending APIs.",
+      "stats": {
+        "ticket_count": 237,
+        "period_start": "2026-01-05",
+        "period_end": "2026-12-08",
+        "ticket_types": {
+          "To Validate": 107,
+          "Bug": 97,
+          "Feature Request": 6,
+          "Customization": 4,
+          "Deploy issues": 4,
+          "(none)": 3,
+          "Error Report": 3,
+          "Invalid": 2,
+          "Performance": 2,
+          "Functional Query": 2,
+          "Server Down": 1,
+          "FC Invoice/Billing": 1,
+          "Service Request": 1,
+          "Site Down": 1,
+          "FC Storage": 1,
+          "Data Issue": 1,
+          "Non Replicable": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "Negative or wrong principal, due and POS values",
+          "ticket_refs": []
+        },
+        {
+          "title": "Reposting Tool failures",
+          "ticket_refs": []
+        },
+        {
+          "title": "Write-off and settled status is wrong",
+          "ticket_refs": []
+        },
+        {
+          "title": "Report and ledger downloads fail",
+          "ticket_refs": []
+        },
+        {
+          "title": "Repayment schedule or demand is wrong",
+          "ticket_refs": []
+        },
+        {
+          "title": "Collections allocated to the wrong place",
+          "ticket_refs": []
+        },
+        {
+          "title": "Documents stuck in draft or failing to submit",
+          "ticket_refs": []
+        },
+        {
+          "title": "API timeouts and 5xx errors",
+          "ticket_refs": []
+        },
+        {
+          "title": "Restructure gives wrong results",
+          "ticket_refs": []
+        },
+        {
+          "title": "Ledger and GL postings are wrong",
+          "ticket_refs": []
+        },
+        {
+          "title": "Closure and status issues",
+          "ticket_refs": []
+        },
+        {
+          "title": "Interest, penalty and charge values are wrong",
+          "ticket_refs": []
+        },
+        {
+          "title": "Upgrades and migrations change loan behaviour",
+          "ticket_refs": []
+        },
+        {
+          "title": "Loan deductions missing from salary slip",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "marketplace",
+      "name": "Marketplace",
+      "path": "marketplace/README.md",
+      "summary": "The Frappe Cloud Marketplace is the app store for Frappe apps. A site owner installs an app from it onto a site. The app must be on a version the site can use. A publisher lists an app here, adds a version for each Frappe version, and submits each release for review. An audit runs on each submitted release. The Marketplace team approves the release before it is listed.",
+      "stats": {
+        "ticket_count": 204,
+        "period_start": "2026-01-01",
+        "period_end": "2026-12-09",
+        "ticket_types": {
+          "Marketplace App": 107,
+          "To Validate": 26,
+          "Bug": 14,
+          "Deploy issues": 12,
+          "(none)": 10,
+          "Site Related": 7,
+          "FC Marketplace": 6,
+          "How to": 4,
+          "Invalid": 3,
+          "Version Upgrade": 3,
+          "Feature Request": 2,
+          "Unsupported Application": 2,
+          "Customization": 2,
+          "FC Invoice/Billing": 2,
+          "Non Replicable": 1,
+          "Duplicate": 1,
+          "Performance": 1,
+          "Service Request": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "App is waiting in review",
+          "ticket_refs": []
+        },
+        {
+          "title": "Audit fails or does not run again",
+          "ticket_refs": []
+        },
+        {
+          "title": "Frappe version support and branches",
+          "ticket_refs": []
+        },
+        {
+          "title": "App name conflicts and duplicate listings",
+          "ticket_refs": []
+        },
+        {
+          "title": "App does not install or does not show on a site",
+          "ticket_refs": []
+        },
+        {
+          "title": "Site update or migrate fails",
+          "ticket_refs": []
+        },
+        {
+          "title": "GitHub connection, repository and ownership",
+          "ticket_refs": []
+        },
+        {
+          "title": "Billing, payouts and subscriptions",
+          "ticket_refs": []
+        },
+        {
+          "title": "Listing content and visibility",
+          "ticket_refs": []
+        },
+        {
+          "title": "Removing, disabling or replacing an app",
+          "ticket_refs": []
+        },
+        {
+          "title": "Third-party apps and out-of-scope questions",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "frappe-learning",
+      "name": "Frappe Learning",
+      "path": "frappe-learning/README.md",
+      "summary": "Frappe Learning (also called LMS) is the learning app for courses, lessons, quizzes, certificates, batches, and student enrolments. It runs on Frappe Framework. Many tickets come from app updates that fail on Frappe Cloud, and from SCORM packages.",
+      "stats": {
+        "ticket_count": 135,
+        "period_start": "2026-01-02",
+        "period_end": "2026-12-09",
+        "ticket_types": {
+          "Bug": 47,
+          "To Validate": 32,
+          "Deploy issues": 9,
+          "Functional Query": 7,
+          "How to": 6,
+          "Customization": 5,
+          "Site Related": 3,
+          "Non Replicable": 3,
+          "Internal": 2,
+          "Sales Query": 2,
+          "UI/UX": 2,
+          "Server Down": 2,
+          "Version Upgrade": 2,
+          "Site Down": 2,
+          "Data Issue": 1,
+          "Service Request": 1,
+          "Subscription/Renewal": 1,
+          "FC Invoice/Billing": 1,
+          "User Issue": 1,
+          "Feature Request": 1,
+          "Error Report": 1,
+          "FS Evaluations": 1,
+          "System Down": 1,
+          "(none)": 1,
+          "Invalid": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "1. Update, deploy, or install fails (about 20 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "2. Site down or login errors after an install or update (about 12 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "3. SCORM packages (about 12 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "4. Quiz, lesson completion, progress, and certificates (about 15 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "5. Uploads, media, and lesson content (about 15 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "6. Enrolments, batches, students, and webhooks (about 10 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "7. Payments and checkout (about 8 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "8. Daily usage limit (about 5 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "9. Setup and how-to questions (about 10 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "10. Database full or write limit (about 3 tickets)",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "frappe-insights",
+      "name": "Frappe Insights",
+      "path": "frappe-insights/README.md",
+      "summary": "Frappe Insights is the dashboard and query app. Users build queries, workbooks, charts, and dashboards on top of a site database or another data source such as PostgreSQL. Most tickets are about slow reports, permissions, deploy and version problems, and numbers that do not match ERPNext reports.",
+      "stats": {
+        "ticket_count": 74,
+        "period_start": "2026-01-06",
+        "period_end": "2026-12-04",
+        "ticket_types": {
+          "To Validate": 25,
+          "Bug": 24,
+          "Feature Request": 4,
+          "Performance": 3,
+          "How to": 3,
+          "Deploy issues": 2,
+          "Data Issue": 2,
+          "Functional Query": 2,
+          "(none)": 2,
+          "Site Down": 2,
+          "Server Down": 1,
+          "UI/UX": 1,
+          "Service Request": 1,
+          "Internal": 1,
+          "Customization": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "1. Slow reports, \"Server is busy\", and high server use (about 15 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "2. Install, deploy, update, and v2 to v3 migration (about 15 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "3. Permissions, sharing, and what users can see (about 10 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "4. Database connections (PostgreSQL, SSL, TLS) (about 7 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "5. Numbers, fiscal year, currency, and mismatch with ERPNext reports (about 10 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "6. Export, filters, and dashboard dropdowns (about 5 tickets)",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "prm",
+      "name": "PRM (Partner Relationship Management)",
+      "path": "prm/README.md",
+      "summary": "PRM is the partner side of Frappe Cloud. Frappe partners use it to see partner leads, manage their partner profile on the Frappe website, link certificates, and approve customers linked to their partner account. Most tickets are about certificates, partner listings, and access to the partner section.",
+      "stats": {
+        "ticket_count": 50,
+        "period_start": "2026-01-06",
+        "period_end": "2026-12-08",
+        "ticket_types": {
+          "To Validate": 17,
+          "Bug": 9,
+          "(none)": 4,
+          "Site Related": 4,
+          "Feature Request": 3,
+          "Data Issue": 2,
+          "Service Request": 2,
+          "How to": 2,
+          "Site Down": 1,
+          "Partner Customizations": 1,
+          "Subscription/Renewal": 1,
+          "Internal": 1,
+          "Functional Query": 1,
+          "Sales Query": 1,
+          "Billing": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "1. Certificates do not link, show, or count",
+          "ticket_refs": []
+        },
+        {
+          "title": "2. Partner listing or profile shows old or wrong data",
+          "ticket_refs": []
+        },
+        {
+          "title": "3. Partner code and customer approval",
+          "ticket_refs": []
+        },
+        {
+          "title": "4. Partner tier, audit, and activation",
+          "ticket_refs": []
+        },
+        {
+          "title": "5. Login, roles, and portal access",
+          "ticket_refs": []
+        },
+        {
+          "title": "6. Leads and notifications",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "sentry",
+      "name": "Sentry alert tickets",
+      "path": "sentry/README.md",
+      "summary": "Sentry is the error tracking tool behind these tickets. When the same error happens 10 or more times and affects several users, the support system opens a ticket. Its title starts with \"[Sentry]\" and it carries the error text only. The ticket has no stack trace, no steps, and no reply. These are not sales or account requests. The one exception is a near-empty ticket, typed Invalid.",
+      "stats": {
+        "ticket_count": 47,
+        "period_start": "2026-01-01",
+        "period_end": "2026-09-23",
+        "ticket_types": {
+          "Sentry Alert": 46,
+          "Invalid": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "Browser error: \"Cannot read properties of undefined\"",
+          "ticket_refs": []
+        },
+        {
+          "title": "Other browser errors (4 JavaScript, 1 null read)",
+          "ticket_refs": []
+        },
+        {
+          "title": "Server-side Python errors",
+          "ticket_refs": []
+        },
+        {
+          "title": "Invalid ticket",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "frappe-drive",
+      "name": "Frappe Drive",
+      "path": "frappe-drive/README.md",
+      "summary": "Frappe Drive is the file storage app. It stores folders, files, teams, and shares. It runs on Frappe Framework and can keep files on local disk or on S3 storage. Tickets are mostly about folder errors, sharing, storage setup, and upgrade problems.",
+      "stats": {
+        "ticket_count": 27,
+        "period_start": "2026-01-09",
+        "period_end": "2026-11-27",
+        "ticket_types": {
+          "Bug": 11,
+          "To Validate": 10,
+          "Deploy issues": 2,
+          "Functional Query": 2,
+          "(none)": 1,
+          "Customization": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "1. Folder creation errors and internal errors (about 5 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "2. Sharing and permissions (about 6 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "3. Files missing, not previewing, or uploads failing (about 5 tickets, one incident)",
+          "ticket_refs": []
+        },
+        {
+          "title": "4. Background jobs and error logs (about 5 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "5. Deploy and install failures (about 4 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "6. Storage quota shows the wrong limit (about 1 ticket)",
+          "ticket_refs": []
+        },
+        {
+          "title": "7. Slow listing of large folders (about 1 ticket)",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Education",
+      "path": "education/README.md",
+      "summary": "Education is the Frappe app for schools and colleges. It adds students, programs, courses, fees and instructors on top of ERPNext. Only a few support tickets reach us for it, and most of them are about version support, install errors, or setup problems with students and customers.",
+      "stats": {
+        "ticket_count": 17,
+        "period_start": "2026-02-02",
+        "period_end": "2026-10-01",
+        "ticket_types": {
+          "To Validate": 4,
+          "Bug": 3,
+          "Marketplace App": 2,
+          "Functional Query": 2,
+          "Sales Query": 1,
+          "Unsupported Plan": 1,
+          "(none)": 1,
+          "Version Upgrade": 1,
+          "Deploy issues": 1,
+          "Feature Request": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "1. Version support (3 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "2. App install and deploy errors on Frappe Cloud (3 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "3. Students, customers, fees and instructors setup (8 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "4. Bugs that belong on the Education GitHub repo (2 tickets)",
+          "ticket_refs": []
+        },
+        {
+          "title": "5. Partner and sales questions (1 ticket)",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "raven",
+      "name": "Raven",
+      "path": "raven/README.md",
+      "summary": "Raven is the chat app for Frappe. Users chat with each other inside a Frappe site. It is installed on a bench or on Frappe Cloud like any other app. Most problems in the tickets are about install, update, or the mobile and Desk views.",
+      "stats": {
+        "ticket_count": 15,
+        "period_start": "2026-09-24",
+        "period_end": "2026-12-04",
+        "ticket_types": {
+          "Bug": 7,
+          "Deploy issues": 3,
+          "Site Down": 2,
+          "Feature Request": 1,
+          "UI/UX": 1,
+          "How to": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "Site down, error or login failure after a Raven update",
+          "ticket_refs": []
+        },
+        {
+          "title": "Install or deploy fails on the bench",
+          "ticket_refs": []
+        },
+        {
+          "title": "Chat not visible in Desk, or Raven missing from the app list",
+          "ticket_refs": []
+        },
+        {
+          "title": "Messages fail, or the mobile app will not save the site URL",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "gameplan",
+      "name": "Gameplan",
+      "path": "gameplan/README.md",
+      "summary": "Gameplan is a project and task app for Frappe. Teams use it for discussions, pages, and tasks. It is installed on a bench first, then on a site. Newer releases put Tasks and Pages behind a switch in Settings.",
+      "stats": {
+        "ticket_count": 13,
+        "period_start": "2026-01-30",
+        "period_end": "2026-11-19",
+        "ticket_types": {
+          "To Validate": 7,
+          "Bug": 4,
+          "Deploy issues": 2
+        }
+      },
+      "problems": [
+        {
+          "title": "Install, deploy, or open the app",
+          "ticket_refs": []
+        },
+        {
+          "title": "Tasks and Pages missing after an update",
+          "ticket_refs": []
+        },
+        {
+          "title": "Cannot delete a Discussion or Page, or error log spam",
+          "ticket_refs": []
+        }
+      ]
+    },
+    {
+      "slug": "managed-press",
+      "name": "Managed Press",
+      "path": "managed-press/README.md",
+      "summary": "Managed Press was a Frappe Cloud offer. Frappe Cloud deployed and managed sites on a customer's own clusters. The offer is discontinued, so most new questions are about closing it out or moving sites.",
+      "stats": {
+        "ticket_count": 12,
+        "period_start": "2026-02-04",
+        "period_end": "2026-12-04",
+        "ticket_types": {
+          "To Validate": 3,
+          "Deploy issues": 3,
+          "Feature Request": 1,
+          "Site Down": 1,
+          "Duplicate": 1,
+          "Sales Query": 1,
+          "Functional Query": 1,
+          "Site Related": 1
+        }
+      },
+      "problems": [
+        {
+          "title": "Customer asks about the offer",
+          "ticket_refs": []
+        },
+        {
+          "title": "Deployment gets stuck or fails",
+          "ticket_refs": []
+        },
+        {
+          "title": "Production site is slow or unresponsive",
+          "ticket_refs": []
+        },
+        {
+          "title": "Site shows a deletion warning after payment",
+          "ticket_refs": []
+        },
+        {
+          "title": "Metrics or worker settings are wrong",
+          "ticket_refs": []
+        },
+        {
+          "title": "Site missing from the support form list",
+          "ticket_refs": []
+        }
+      ]
+    }
+  ]
+}
